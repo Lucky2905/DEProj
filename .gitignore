@@ -1,0 +1,35 @@
+# Virtual Env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data files
+data/
+*.csv
+*.json
+*.parquet
+
+# Airflow (future use)
+airflow.db
+airflow.cfg
+
+# Misc
+*.sqlite3
